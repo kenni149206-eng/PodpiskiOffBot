@@ -1,2 +1,2 @@
-# PodpiskiOffBot
-Трекер подписок для Telegram-бота (экономим на ненужных платежах)
+aiogram==3.*
+tinydb
